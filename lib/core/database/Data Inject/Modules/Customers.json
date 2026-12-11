@@ -1,0 +1,8 @@
+{
+  "id": "customers",
+  "title": "Customers",
+  "group": "PEOPLE & PARTNERS",
+  "icon": "groups",
+  "order": 9,
+  "status": "enable"
+}

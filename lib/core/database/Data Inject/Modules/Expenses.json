@@ -1,0 +1,8 @@
+{
+  "id": "expenses",
+  "title": "Expenses",
+  "group": "DAILY OPERATIONS",
+  "icon": "receipt_long",
+  "order": 8,
+  "status": "enable"
+}

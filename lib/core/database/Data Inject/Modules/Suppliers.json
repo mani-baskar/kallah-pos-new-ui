@@ -1,0 +1,8 @@
+{
+  "id": "suppliers",
+  "title": "Suppliers",
+  "group": "PEOPLE & PARTNERS",
+  "icon": "local_shipping",
+  "order": 10,
+  "status": "enable"
+}

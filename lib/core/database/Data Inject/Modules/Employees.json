@@ -1,0 +1,8 @@
+{
+  "id": "employees",
+  "title": "Employees",
+  "group": "PEOPLE & PARTNERS",
+  "icon": "badge",
+  "order": 11,
+  "status": "enable"
+}

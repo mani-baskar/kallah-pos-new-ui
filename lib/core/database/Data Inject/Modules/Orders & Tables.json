@@ -1,0 +1,8 @@
+{
+  "id": "orders",
+  "title": "Orders & Tables",
+  "group": "YOUR SHOP",
+  "icon": "restaurant",
+  "order": 4,
+  "status": "enable"
+}

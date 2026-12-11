@@ -1,0 +1,8 @@
+{
+  "id": "administration",
+  "title": "Administration",
+  "group": "BUSINESS MANAGEMENT",
+  "icon": "admin_panel_settings",
+  "order": 14,
+  "status": "enable"
+}

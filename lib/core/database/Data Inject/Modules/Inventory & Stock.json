@@ -1,0 +1,8 @@
+{
+  "id": "inventory",
+  "title": "Inventory & Stock",
+  "group": "YOUR SHOP",
+  "icon": "inventory",
+  "order": 2,
+  "status": "enable"
+}

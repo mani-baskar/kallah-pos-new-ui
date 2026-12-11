@@ -1,0 +1,383 @@
+{
+  "id": "dashboard",
+  "title": "Dashboard",
+  "group": "YOUR SHOP",
+  "icon": "space_dashboard",
+  "order": 1,
+  "status": "enable",
+  "dashboard": {
+    "defaultPeriod": "last_7_days",
+    "periods": {
+      "today": {
+        "label": "Today",
+        "caption": "19 Nov 2026",
+        "kpis": [
+          {
+            "title": "Overall Sales",
+            "value": "₹1,142.00",
+            "description": "Posted + locally saved",
+            "icon": "show_chart",
+            "highlight": true
+          },
+          {
+            "title": "UPI Bills · Saved",
+            "value": "₹850.00",
+            "description": "Local UPI · payment not verified",
+            "icon": "qr_code"
+          },
+          {
+            "title": "Bills needing review",
+            "value": "1",
+            "description": "Excluded from Overall Sales",
+            "icon": "warning"
+          },
+          {
+            "title": "Collections",
+            "value": "₹292.00",
+            "description": "Confirmed · posted bills",
+            "icon": "payments"
+          },
+          {
+            "title": "Sales Bills",
+            "value": "3",
+            "description": "Posted + locally saved",
+            "icon": "receipt"
+          },
+          {
+            "title": "Paid expenses",
+            "value": "₹0.00",
+            "description": "Recorded references",
+            "icon": "list"
+          },
+          {
+            "title": "Purchases",
+            "value": "₹0.00",
+            "description": "Posted documents",
+            "icon": "shopping_bag"
+          },
+          {
+            "title": "Cash drawer",
+            "value": "₹2,142.00",
+            "description": "Current session",
+            "icon": "wallet"
+          }
+        ],
+        "salesTrend": {
+          "title": "Sales Trend",
+          "points": [
+            {
+              "label": "19 Nov",
+              "value": 1142,
+              "display": "₹1,142.00"
+            }
+          ]
+        }
+      },
+      "last_7_days": {
+        "label": "Last 7 Days",
+        "caption": "12 Nov – 18 Nov 2026",
+        "kpis": [
+          {
+            "title": "Overall Sales",
+            "value": "₹6,353.00",
+            "description": "Posted + locally saved",
+            "icon": "show_chart",
+            "highlight": true
+          },
+          {
+            "title": "UPI Bills · Saved",
+            "value": "₹5,000.00",
+            "description": "Local UPI · payment not verified",
+            "icon": "qr_code"
+          },
+          {
+            "title": "Bills needing review",
+            "value": "2",
+            "description": "Excluded from Overall Sales",
+            "icon": "warning"
+          },
+          {
+            "title": "Collections",
+            "value": "₹1,353.00",
+            "description": "Confirmed · posted bills",
+            "icon": "payments"
+          },
+          {
+            "title": "Sales Bills",
+            "value": "16",
+            "description": "Posted + locally saved",
+            "icon": "receipt"
+          },
+          {
+            "title": "Paid expenses",
+            "value": "₹0.00",
+            "description": "Recorded references",
+            "icon": "list"
+          },
+          {
+            "title": "Purchases",
+            "value": "₹0.00",
+            "description": "Posted documents",
+            "icon": "shopping_bag"
+          },
+          {
+            "title": "Cash drawer",
+            "value": "₹2,142.00",
+            "description": "Current session",
+            "icon": "wallet"
+          }
+        ],
+        "salesTrend": {
+          "title": "Sales Trend",
+          "points": [
+            {
+              "label": "12 Nov",
+              "value": 690,
+              "display": "₹690.00"
+            },
+            {
+              "label": "13 Nov",
+              "value": 875,
+              "display": "₹875.00"
+            },
+            {
+              "label": "14 Nov",
+              "value": 1023,
+              "display": "₹1,023.00"
+            },
+            {
+              "label": "15 Nov",
+              "value": 610,
+              "display": "₹610.00"
+            },
+            {
+              "label": "16 Nov",
+              "value": 945,
+              "display": "₹945.00"
+            },
+            {
+              "label": "17 Nov",
+              "value": 1068,
+              "display": "₹1,068.00"
+            },
+            {
+              "label": "18 Nov",
+              "value": 1142,
+              "display": "₹1,142.00"
+            }
+          ]
+        }
+      },
+      "last_30_days": {
+        "label": "Last 30 Days",
+        "caption": "20 Oct – 18 Nov 2026",
+        "kpis": [
+          {
+            "title": "Overall Sales",
+            "value": "₹28,540.00",
+            "description": "Posted + locally saved",
+            "icon": "show_chart",
+            "highlight": true
+          },
+          {
+            "title": "UPI Bills · Saved",
+            "value": "₹19,870.00",
+            "description": "Local UPI · payment not verified",
+            "icon": "qr_code"
+          },
+          {
+            "title": "Bills needing review",
+            "value": "6",
+            "description": "Excluded from Overall Sales",
+            "icon": "warning"
+          },
+          {
+            "title": "Collections",
+            "value": "₹8,670.00",
+            "description": "Confirmed · posted bills",
+            "icon": "payments"
+          },
+          {
+            "title": "Sales Bills",
+            "value": "84",
+            "description": "Posted + locally saved",
+            "icon": "receipt"
+          },
+          {
+            "title": "Paid expenses",
+            "value": "₹1,450.00",
+            "description": "Recorded references",
+            "icon": "list"
+          },
+          {
+            "title": "Purchases",
+            "value": "₹4,250.00",
+            "description": "Posted documents",
+            "icon": "shopping_bag"
+          },
+          {
+            "title": "Cash drawer",
+            "value": "₹2,142.00",
+            "description": "Current session",
+            "icon": "wallet"
+          }
+        ],
+        "salesTrend": {
+          "title": "Sales Trend",
+          "points": [
+            {
+              "label": "20 Oct",
+              "value": 719,
+              "display": "₹719.00"
+            },
+            {
+              "label": "21 Oct",
+              "value": 829,
+              "display": "₹829.00"
+            },
+            {
+              "label": "22 Oct",
+              "value": 689,
+              "display": "₹689.00"
+            },
+            {
+              "label": "23 Oct",
+              "value": 979,
+              "display": "₹979.00"
+            },
+            {
+              "label": "24 Oct",
+              "value": 1059,
+              "display": "₹1,059.00"
+            },
+            {
+              "label": "25 Oct",
+              "value": 874,
+              "display": "₹874.00"
+            },
+            {
+              "label": "26 Oct",
+              "value": 999,
+              "display": "₹999.00"
+            },
+            {
+              "label": "27 Oct",
+              "value": 1179,
+              "display": "₹1,179.00"
+            },
+            {
+              "label": "28 Oct",
+              "value": 779,
+              "display": "₹779.00"
+            },
+            {
+              "label": "29 Oct",
+              "value": 909,
+              "display": "₹909.00"
+            },
+            {
+              "label": "30 Oct",
+              "value": 1099,
+              "display": "₹1,099.00"
+            },
+            {
+              "label": "31 Oct",
+              "value": 969,
+              "display": "₹969.00"
+            },
+            {
+              "label": "1 Nov",
+              "value": 839,
+              "display": "₹839.00"
+            },
+            {
+              "label": "2 Nov",
+              "value": 1029,
+              "display": "₹1,029.00"
+            },
+            {
+              "label": "3 Nov",
+              "value": 919,
+              "display": "₹919.00"
+            },
+            {
+              "label": "4 Nov",
+              "value": 1289,
+              "display": "₹1,289.00"
+            },
+            {
+              "label": "5 Nov",
+              "value": 1159,
+              "display": "₹1,159.00"
+            },
+            {
+              "label": "6 Nov",
+              "value": 709,
+              "display": "₹709.00"
+            },
+            {
+              "label": "7 Nov",
+              "value": 1019,
+              "display": "₹1,019.00"
+            },
+            {
+              "label": "8 Nov",
+              "value": 1089,
+              "display": "₹1,089.00"
+            },
+            {
+              "label": "9 Nov",
+              "value": 909,
+              "display": "₹909.00"
+            },
+            {
+              "label": "10 Nov",
+              "value": 1039,
+              "display": "₹1,039.00"
+            },
+            {
+              "label": "11 Nov",
+              "value": 1104,
+              "display": "₹1,104.00"
+            },
+            {
+              "label": "12 Nov",
+              "value": 690,
+              "display": "₹690.00"
+            },
+            {
+              "label": "13 Nov",
+              "value": 875,
+              "display": "₹875.00"
+            },
+            {
+              "label": "14 Nov",
+              "value": 1023,
+              "display": "₹1,023.00"
+            },
+            {
+              "label": "15 Nov",
+              "value": 610,
+              "display": "₹610.00"
+            },
+            {
+              "label": "16 Nov",
+              "value": 945,
+              "display": "₹945.00"
+            },
+            {
+              "label": "17 Nov",
+              "value": 1068,
+              "display": "₹1,068.00"
+            },
+            {
+              "label": "18 Nov",
+              "value": 1142,
+              "display": "₹1,142.00"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

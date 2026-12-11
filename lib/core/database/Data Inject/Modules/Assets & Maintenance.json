@@ -1,0 +1,8 @@
+{
+  "id": "assets",
+  "title": "Assets & Maintenance",
+  "group": "BUSINESS MANAGEMENT",
+  "icon": "handyman",
+  "order": 13,
+  "status": "enable"
+}

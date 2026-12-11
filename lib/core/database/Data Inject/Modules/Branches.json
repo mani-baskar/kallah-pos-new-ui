@@ -1,0 +1,8 @@
+{
+  "id": "branches",
+  "title": "Branches",
+  "group": "BUSINESS MANAGEMENT",
+  "icon": "storefront",
+  "order": 12,
+  "status": "enable"
+}

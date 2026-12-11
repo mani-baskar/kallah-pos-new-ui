@@ -1,0 +1,8 @@
+{
+  "id": "sales",
+  "title": "Sales & Billing",
+  "group": "YOUR SHOP",
+  "icon": "point_of_sale",
+  "order": 3,
+  "status": "enable"
+}

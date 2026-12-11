@@ -1,0 +1,8 @@
+{
+  "id": "cash",
+  "title": "Cash Handling",
+  "group": "DAILY OPERATIONS",
+  "icon": "account_balance_wallet",
+  "order": 7,
+  "status": "enable"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "KALLAH POS v2 (Flutter)",
+  "description": "Unified Windows & Android Flutter POS codebase combining Work 1 production backend engines with Work 2 adaptive multi-tab UI, dynamic LD/LT/LP license routing, RBAC, 8 themes, and Secret Console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

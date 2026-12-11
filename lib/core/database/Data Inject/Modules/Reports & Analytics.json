@@ -1,0 +1,8 @@
+{
+  "id": "reports",
+  "title": "Reports & Analytics",
+  "group": "BUSINESS MANAGEMENT",
+  "icon": "bar_chart",
+  "order": 15,
+  "status": "enable"
+}
